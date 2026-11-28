@@ -4,7 +4,7 @@
     "name": "06 Artes",
     "url": "https://drive.google.com/drive/folders/1ab1a50IRolSq5qydzycRsGctbG8J9gmP"
   },
-  "sincronizado": "2026-11-28T18:30:16.922Z",
+  "sincronizado": "2026-11-28T23:31:42.746Z",
   "avisos": [],
   "months": {
     "2026-10": {
@@ -452,6 +452,21 @@
         "campana": "Nexus - Meta",
         "driveId": "138Aj3xjxaULLGtzNo_BLeNcyCqIt4-I9",
         "kind": "video"
+      },
+      {
+        "file": "Black Days - carrusel (Carrusel)",
+        "campana": "Nexus - Meta",
+        "driveId": "1N98HFTp7sT50UmsS3l3ArUGaP9Kk7MVE",
+        "kind": "carrusel",
+        "slides": [
+          "1N98HFTp7sT50UmsS3l3ArUGaP9Kk7MVE",
+          "1XqK9hlL6R7BVUWPYsMhrv9J65xjqdcwO",
+          "1l5v15Q59bgzgjb2H0kw0PXJJoUcDe8pw",
+          "1MMwgQbkzhS9j7FuQq-6swYRbCQH7ObVB",
+          "1o0IwnCik1ezh3hhnD37nxahuLQU54zPQ",
+          "1iaIlSGe2DnssP6dl6v5oZs7-7JPqLwdA"
+        ],
+        "ordenIncierto": true
       },
       {
         "file": "Black Days - Imagen (Carrusel)",

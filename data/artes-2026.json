@@ -4,7 +4,7 @@
     "name": "06 Artes",
     "url": "https://drive.google.com/drive/folders/1ab1a50IRolSq5qydzycRsGctbG8J9gmP"
   },
-  "sincronizado": "2026-11-29T11:24:39.572Z",
+  "sincronizado": "2026-11-29T14:25:31.051Z",
   "avisos": [],
   "months": {
     "2026-10": {
@@ -467,6 +467,12 @@
           "1iaIlSGe2DnssP6dl6v5oZs7-7JPqLwdA"
         ],
         "ordenIncierto": true
+      },
+      {
+        "file": "Black Days - Imagen - Prueba.jpg",
+        "campana": "Nexus - Meta",
+        "driveId": "1RAsxNt3IDX2CPexABrJveDJKO2bcL2n1",
+        "kind": "imagen"
       },
       {
         "file": "Black Days - Imagen (Carrusel)",

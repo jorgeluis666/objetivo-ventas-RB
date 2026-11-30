@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-29T13:59:02",
+  "generated": "2026-11-30T10:32:50",
   "fuente2026": {
     "carpeta": "1JJdjIzDu2CrhcBI9gBUTUuPAXnKYUQal",
     "archivo": {
       "id": "10gU7SBOlo5-dWgPryagbZzOmce0971ZpSKFDiDLq1I0",
       "nombre": "Ventas Royal Baby - 2026"
     },
-    "ultimoDia": "2026-11-22"
+    "ultimoDia": "2026-11-29"
   },
   "ciclo": {
     "cierre": 25,
@@ -155,20 +155,20 @@
       "Tienda": 54333.3
     },
     "Noviembre": {
-      "WhatsApp": 7489.5,
+      "WhatsApp": 7893.5,
       "Instagram": 1146.7,
       "Facebook": 0,
-      "Showroom": 2209.4,
-      "Web": 7299.5,
-      "Tienda": 73159.4
+      "Showroom": 2472.2,
+      "Web": 7815.05,
+      "Tienda": 86414.1
     },
     "Diciembre": {
-      "WhatsApp": 0,
+      "WhatsApp": 229,
       "Instagram": 0,
       "Facebook": 0,
       "Showroom": 0,
-      "Web": 0,
-      "Tienda": 0
+      "Web": 3350,
+      "Tienda": 13960.79
     }
   },
   "weeklyData": {
@@ -857,13 +857,13 @@
         "w": 5,
         "desde": "2026-11-23",
         "hasta": "2026-11-25",
-        "TOTAL": 0,
-        "WHATSAPP": 0,
+        "TOTAL": 14437.05,
+        "WHATSAPP": 404,
         "INSTAGRAM": 0,
         "FACEBOOK": 0,
-        "SHOWROOM": 0,
-        "WEB": 0,
-        "TIENDA": 0
+        "SHOWROOM": 262.8,
+        "WEB": 515.55,
+        "TIENDA": 13254.7
       }
     ],
     "Diciembre": [
@@ -871,13 +871,13 @@
         "w": 1,
         "desde": "2026-11-26",
         "hasta": "2026-11-29",
-        "TOTAL": 0,
-        "WHATSAPP": 0,
+        "TOTAL": 17539.79,
+        "WHATSAPP": 229,
         "INSTAGRAM": 0,
         "FACEBOOK": 0,
         "SHOWROOM": 0,
-        "WEB": 0,
-        "TIENDA": 0
+        "WEB": 3350,
+        "TIENDA": 13960.79
       },
       {
         "w": 2,
@@ -1011,20 +1011,20 @@
       "TIENDA": 160
     },
     "Noviembre": {
-      "WHATSAPP": 18,
+      "WHATSAPP": 19,
       "INSTAGRAM": 5,
       "FACEBOOK": 0,
-      "SHOWROOM": 6,
-      "WEB": 24,
-      "TIENDA": 176
+      "SHOWROOM": 7,
+      "WEB": 27,
+      "TIENDA": 186
     },
     "Diciembre": {
-      "WHATSAPP": 0,
+      "WHATSAPP": 1,
       "INSTAGRAM": 0,
       "FACEBOOK": 0,
       "SHOWROOM": 0,
-      "WEB": 0,
-      "TIENDA": 0
+      "WEB": 11,
+      "TIENDA": 33
     }
   },
   "daily2026": {
@@ -2987,7 +2987,7 @@
         708,
         0,
         0,
-        0,
+        404,
         0
       ],
       "Instagram": [
@@ -3085,7 +3085,7 @@
         0,
         0,
         0,
-        0,
+        262.8,
         0,
         0
       ],
@@ -3118,9 +3118,9 @@
         106.6,
         0,
         496.8,
-        0,
-        0,
-        0
+        54.9,
+        206.4,
+        254.25
       ],
       "Tienda": [
         1986.5,
@@ -3151,9 +3151,9 @@
         1511.1,
         3105.7,
         2549,
-        0,
-        0,
-        0
+        5175,
+        6619.8,
+        1459.9
       ]
     },
     "Diciembre": {
@@ -3161,12 +3161,10 @@
         0,
         0,
         0,
-        0,
-        0,
+        229,
         0
       ],
       "Instagram": [
-        0,
         0,
         0,
         0,
@@ -3178,7 +3176,6 @@
         0,
         0,
         0,
-        0,
         0
       ],
       "Showroom": [
@@ -3186,23 +3183,20 @@
         0,
         0,
         0,
-        0,
         0
       ],
       "Web": [
+        2289.4,
+        666.15,
         0,
-        0,
-        0,
-        0,
-        0,
+        394.45,
         0
       ],
       "Tienda": [
-        0,
-        0,
-        0,
-        0,
-        0,
+        4012.8,
+        2947.2,
+        5120.6,
+        1880.19,
         0
       ]
     }

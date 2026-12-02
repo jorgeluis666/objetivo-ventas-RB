@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T18:30:38.772Z",
+  "generatedAt": "2026-12-02T23:31:57.806Z",
   "currency": "PEN",
   "rules": [
     "Meta Ads llega por día y la serie diaria es real. Google Ads depende del informe: el de Nexus trae la columna Día y va con serie diaria real (granularity «diaria», google.daily: una fila por día y campaña); el exportado a mano no la trae y el mes es un total (granularity «mensual»), que el tablero reparte entre los días que cubre para poder sumarlo por ciclo de venta.",
@@ -19,7 +19,7 @@
       "folderUrl": "https://drive.google.com/drive/folders/1TT5KTVZuGlFc7OqvGAz9nuRVyJFvwJpd",
       "discovery": "apps script",
       "files": [
-        { "id": "10Zn7WLObyHDWSfeJlT9GRyVj7v6TkZAiJGiwECW3YFY", "name": "Royal Baby GA - Diciembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T18:02:30.991Z" },
+        { "id": "10Zn7WLObyHDWSfeJlT9GRyVj7v6TkZAiJGiwECW3YFY", "name": "Royal Baby GA - Diciembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T23:02:10.474Z" },
         { "id": "1l7RSkz0peNUQSQrToHZDkb5AkJaYIc0c5bueefDugys", "name": "Royal Baby GA - Noviembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T18:01:47.356Z" },
         { "id": "1trufAhvEwhHGVC1T8a9v0_rPDFa9EttIFi-mD6MjGVI", "name": "Royal Baby GA - Octubre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-11-30T23:01:29.409Z" },
         { "id": "14hfRraHyl3WHlqoEwVvnGjQAK_IRGITW_lpiUqplkzw", "name": "Royal Baby GA - Septiembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-10-31T23:00:31.029Z" },
@@ -39,8 +39,8 @@
       "folderUrl": "https://drive.google.com/drive/folders/1kjz_QSgFpkd9semvyjrlLQi3ETH8-DPm",
       "discovery": "apps script",
       "files": [
-        { "id": "1i9iHL8uTIrVVoSnC_mrvHnKJjdu4xSY6Obcr14a3W-U", "name": "Royal Baby - Diciembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T18:01:02.833Z" },
-        { "id": "1nn3phwslw1GTlpjBHFa-zI_dQEUCbsEnZ2NwQWtMOQk", "name": "Royal Baby - Noviembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T18:00:57.010Z" },
+        { "id": "1i9iHL8uTIrVVoSnC_mrvHnKJjdu4xSY6Obcr14a3W-U", "name": "Royal Baby - Diciembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T23:00:48.734Z" },
+        { "id": "1nn3phwslw1GTlpjBHFa-zI_dQEUCbsEnZ2NwQWtMOQk", "name": "Royal Baby - Noviembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T23:00:43.037Z" },
         { "id": "1KlbLoCR--a_oMVPBv2meKtBLzvqOSvYUFS5mjbCHrys", "name": "Royal Baby - Octubre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-11-30T23:01:00.004Z" },
         { "id": "1_iTA-Gaj1YTI8JjL2_JgwlyzYLf5obuMR4Pm9BZMlSI", "name": "Royal Baby - Septiembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-11-01T01:37:10.271Z" },
         { "id": "1hRh2Xh8l1Cd2GMDX7m46S21w_0nnYKXWH0JbHOCbsec", "name": "Royal Baby - Agosto 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-10-02T04:00:41.081Z" },
@@ -9277,9 +9277,9 @@
         "detail": null
       },
       "meta": {
-        "capturedAt": "2026-12-02T13:00:01-05:00",
+        "capturedAt": "2026-12-02T18:00:01-05:00",
         "captureProvider": "Nexus",
-        "source": { "name": "Royal Baby - Noviembre 2026", "id": "1nn3phwslw1GTlpjBHFa-zI_dQEUCbsEnZ2NwQWtMOQk", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T18:00:57.010Z" },
+        "source": { "name": "Royal Baby - Noviembre 2026", "id": "1nn3phwslw1GTlpjBHFa-zI_dQEUCbsEnZ2NwQWtMOQk", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T23:00:43.037Z" },
         "monthFrom": "contenido",
         "granularity": "diaria",
         "coverage": { "start": "2026-11-01", "end": "2026-11-30", "days": 30, "daysInMonth": 30, "complete": true },
@@ -10061,67 +10061,67 @@
       "id": "2026-12",
       "label": "Diciembre 2026",
       "google": {
-        "source": { "name": "Royal Baby GA - Diciembre 2026", "id": "10Zn7WLObyHDWSfeJlT9GRyVj7v6TkZAiJGiwECW3YFY", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T18:02:30.991Z" },
+        "source": { "name": "Royal Baby GA - Diciembre 2026", "id": "10Zn7WLObyHDWSfeJlT9GRyVj7v6TkZAiJGiwECW3YFY", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T23:02:10.474Z" },
         "monthFrom": "contenido",
         "granularity": "diaria",
         "coverage": { "start": "2026-12-01", "end": "2026-12-02", "days": 1, "daysInMonth": 31, "complete": false },
         "segmentation": null,
         "campaignsComplete": true,
         "totalsSource": "suma de los totales por tipo de campaña",
-        "totals": { "cost": 4.13, "impressions": 113, "clicks": 13, "conversions": 2, "purchases": null, "allConversions": null, "conversionValue": null, "ctr": 0.115044, "cpc": 0.32, "costPerConversion": 2.07, "costPerPurchase": null, "roas": null },
+        "totals": { "cost": 12.99, "impressions": 269, "clicks": 34, "conversions": 4, "purchases": null, "allConversions": null, "conversionValue": null, "ctr": 0.126394, "cpc": 0.38, "costPerConversion": 3.25, "costPerPurchase": null, "roas": null },
         "conversionsByCategory": null,
         "byType": [
-          { "type": "Búsqueda", "cost": 4.13, "impressions": 113, "clicks": 13, "conversions": 2, "purchases": 0, "allConversions": 0, "conversionValue": 0, "ctr": 0.115044, "cpc": 0.32, "costPerConversion": 2.07, "costPerPurchase": null, "roas": 0, "fromCampaigns": true }
+          { "type": "Búsqueda", "cost": 12.99, "impressions": 269, "clicks": 34, "conversions": 4, "purchases": 0, "allConversions": 0, "conversionValue": 0, "ctr": 0.126394, "cpc": 0.38, "costPerConversion": 3.25, "costPerPurchase": null, "roas": 0, "fromCampaigns": true }
         ],
         "campaigns": [
-          { "campaign": "Search | LR", "status": "Habilitada", "type": "Búsqueda", "dailyBudget": null, "complete": true, "cost": 4.13, "impressions": 113, "clicks": 13, "conversions": 2, "purchases": null, "allConversions": null, "conversionValue": null, "ctr": 0.115044, "cpc": 0.32, "costPerConversion": 2.07, "costPerPurchase": null, "roas": null, "conversionsByCategory": null }
+          { "campaign": "Search | LR", "status": "Habilitada", "type": "Búsqueda", "dailyBudget": null, "complete": true, "cost": 12.99, "impressions": 269, "clicks": 34, "conversions": 4, "purchases": null, "allConversions": null, "conversionValue": null, "ctr": 0.126394, "cpc": 0.38, "costPerConversion": 3.25, "costPerPurchase": null, "roas": null, "conversionsByCategory": null }
         ],
         "daily": [
-          { "day": "2026-12-02", "campaign": "Search | LR", "cost": 4.13, "impressions": 113, "clicks": 13, "conversions": 2, "purchases": null, "allConversions": null, "conversionValue": null }
+          { "day": "2026-12-02", "campaign": "Search | LR", "cost": 12.99, "impressions": 269, "clicks": 34, "conversions": 4, "purchases": null, "allConversions": null, "conversionValue": null }
         ],
         "checks": [],
         "repairs": [],
         "detail": null
       },
       "meta": {
-        "capturedAt": "2026-12-02T13:00:01-05:00",
+        "capturedAt": "2026-12-02T18:00:01-05:00",
         "captureProvider": "Nexus",
-        "source": { "name": "Royal Baby - Diciembre 2026", "id": "1i9iHL8uTIrVVoSnC_mrvHnKJjdu4xSY6Obcr14a3W-U", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T18:01:02.833Z" },
+        "source": { "name": "Royal Baby - Diciembre 2026", "id": "1i9iHL8uTIrVVoSnC_mrvHnKJjdu4xSY6Obcr14a3W-U", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-02T23:00:48.734Z" },
         "monthFrom": "contenido",
         "granularity": "diaria",
         "coverage": { "start": "2026-12-01", "end": "2026-12-02", "days": 2, "daysInMonth": 31, "complete": false },
         "currency": "PEN",
         "rows": 6,
-        "totals": { "spend": 100.43, "impressions": 13006, "linkClicks": 234, "allClicks": 528, "interactions": null, "purchases": 0, "purchaseValue": 0, "conversations": 34, "landingViews": null, "addToCart": null, "checkouts": null, "ctr": 0.040597, "linkCtr": 0.017992, "cpm": 7.72, "cpc": 0.43, "costPerPurchase": null, "roas": 0 },
+        "totals": { "spend": 116.53, "impressions": 15143, "linkClicks": 280, "allClicks": 626, "interactions": null, "purchases": 0, "purchaseValue": 0, "conversations": 49, "landingViews": null, "addToCart": null, "checkouts": null, "ctr": 0.041339, "linkCtr": 0.01849, "cpm": 7.7, "cpc": 0.42, "costPerPurchase": null, "roas": 0 },
         "resultsByType": {},
         "campaigns": [
-          { "campaign": "Ventas E-Commerce | 2026 | LR | Inv. Total | Ver01", "objective": null, "resultType": null, "results": 0, "costPerResult": null, "spend": 50.54, "impressions": 3802, "linkClicks": 158, "allClicks": 241, "interactions": null, "purchases": 0, "purchaseValue": 0, "conversations": 3, "landingViews": null, "addToCart": null, "checkouts": null, "ctr": 0.063388, "linkCtr": 0.041557, "cpm": 13.29, "cpc": 0.32, "costPerPurchase": null, "roas": 0 },
-          { "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "objective": null, "resultType": null, "results": 0, "costPerResult": null, "spend": 42.05, "impressions": 3334, "linkClicks": 76, "allClicks": 196, "interactions": null, "purchases": 0, "purchaseValue": 0, "conversations": 31, "landingViews": null, "addToCart": null, "checkouts": null, "ctr": 0.058788, "linkCtr": 0.022795, "cpm": 12.61, "cpc": 0.55, "costPerPurchase": null, "roas": 0 },
-          { "campaign": "Reconocimiento | LR", "objective": null, "resultType": null, "results": 0, "costPerResult": null, "spend": 7.84, "impressions": 5870, "linkClicks": 0, "allClicks": 91, "interactions": null, "purchases": 0, "purchaseValue": 0, "conversations": 0, "landingViews": null, "addToCart": null, "checkouts": null, "ctr": 0.015503, "linkCtr": 0, "cpm": 1.34, "cpc": null, "costPerPurchase": null, "roas": 0 }
+          { "campaign": "Ventas E-Commerce | 2026 | LR | Inv. Total | Ver01", "objective": null, "resultType": null, "results": 0, "costPerResult": null, "spend": 56.79, "impressions": 4438, "linkClicks": 183, "allClicks": 276, "interactions": null, "purchases": 0, "purchaseValue": 0, "conversations": 5, "landingViews": null, "addToCart": null, "checkouts": null, "ctr": 0.06219, "linkCtr": 0.041235, "cpm": 12.8, "cpc": 0.31, "costPerPurchase": null, "roas": 0 },
+          { "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "objective": null, "resultType": null, "results": 0, "costPerResult": null, "spend": 50.9, "impressions": 3977, "linkClicks": 97, "allClicks": 246, "interactions": null, "purchases": 0, "purchaseValue": 0, "conversations": 44, "landingViews": null, "addToCart": null, "checkouts": null, "ctr": 0.061856, "linkCtr": 0.02439, "cpm": 12.8, "cpc": 0.52, "costPerPurchase": null, "roas": 0 },
+          { "campaign": "Reconocimiento | LR", "objective": null, "resultType": null, "results": 0, "costPerResult": null, "spend": 8.84, "impressions": 6728, "linkClicks": 0, "allClicks": 104, "interactions": null, "purchases": 0, "purchaseValue": 0, "conversations": 0, "landingViews": null, "addToCart": null, "checkouts": null, "ctr": 0.015458, "linkCtr": 0, "cpm": 1.31, "cpc": null, "costPerPurchase": null, "roas": 0 }
         ],
         "audience": { "age": null, "gender": null },
         "ads": {
           "count": 16,
           "top": [
-            { "ad": "Outlet - nuevo - 1", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120242310194590380", "spend": 12.43, "impressions": 579, "linkClicks": 12, "purchases": 0, "purchaseValue": 0, "conversations": 7, "roas": 0 },
-            { "ad": "Los detalles que hacen especial la Navidad", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120252483366950380", "spend": 7.74, "impressions": 759, "linkClicks": 27, "purchases": 0, "purchaseValue": 0, "conversations": 7, "roas": 0 },
+            { "ad": "CHRISTMAS SALE · 20%", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120253107908990380", "spend": 7.36, "impressions": 726, "linkClicks": 17, "purchases": 0, "purchaseValue": 0, "conversations": 9, "roas": 0 },
+            { "ad": "Royal Outlet ya está aquí ✨", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120242310194610380", "spend": 4.83, "impressions": 369, "linkClicks": 13, "purchases": 0, "purchaseValue": 0, "conversations": 8, "roas": 0 },
+            { "ad": "Outlet - nuevo - 1", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120242310194590380", "spend": 12.46, "impressions": 582, "linkClicks": 12, "purchases": 0, "purchaseValue": 0, "conversations": 7, "roas": 0 },
+            { "ad": "Los detalles que hacen especial la Navidad", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120252483366950380", "spend": 7.83, "impressions": 770, "linkClicks": 27, "purchases": 0, "purchaseValue": 0, "conversations": 7, "roas": 0 },
             { "ad": "La línea Benedetta está creada para esos momentos", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120252352559420380", "spend": 5.07, "impressions": 477, "linkClicks": 11, "purchases": 0, "purchaseValue": 0, "conversations": 5, "roas": 0 },
-            { "ad": "Royal Outlet ya está aquí ✨", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120242310194610380", "spend": 2.82, "impressions": 230, "linkClicks": 6, "purchases": 0, "purchaseValue": 0, "conversations": 4, "roas": 0 },
-            { "ad": "¿Se acerca el bautizo de tu peque?", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120233424004140380", "spend": 2.41, "impressions": 342, "linkClicks": 7, "purchases": 0, "purchaseValue": 0, "conversations": 3, "roas": 0 },
-            { "ad": "Outlet septiembre", "campaign": "Ventas E-Commerce | 2026 | LR | Inv. Total | Ver01", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120251966231890380", "spend": 41.51, "impressions": 2893, "linkClicks": 149, "purchases": 0, "purchaseValue": 0, "conversations": 2, "roas": 0 },
-            { "ad": "CHRISTMAS SALE · 20%", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120253107908990380", "spend": 4.32, "impressions": 453, "linkClicks": 9, "purchases": 0, "purchaseValue": 0, "conversations": 2, "roas": 0 },
-            { "ad": "La temporada de bautizos comienza aquí", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120252352638720380", "spend": 2.98, "impressions": 248, "linkClicks": 3, "purchases": 0, "purchaseValue": 0, "conversations": 2, "roas": 0 },
+            { "ad": "Outlet septiembre", "campaign": "Ventas E-Commerce | 2026 | LR | Inv. Total | Ver01", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120251966231890380", "spend": 47.76, "impressions": 3529, "linkClicks": 174, "purchases": 0, "purchaseValue": 0, "conversations": 4, "roas": 0 },
+            { "ad": "La temporada de bautizos comienza aquí", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120252352638720380", "spend": 4.27, "impressions": 325, "linkClicks": 4, "purchases": 0, "purchaseValue": 0, "conversations": 3, "roas": 0 },
+            { "ad": "¿Se acerca el bautizo de tu peque?", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120233424004140380", "spend": 3.17, "impressions": 420, "linkClicks": 9, "purchases": 0, "purchaseValue": 0, "conversations": 3, "roas": 0 },
             { "ad": "Dorian Gray - Copia", "campaign": "Ventas E-Commerce | 2026 | LR | Inv. Total | Ver01", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120251622740020380", "spend": 9.03, "impressions": 909, "linkClicks": 9, "purchases": 0, "purchaseValue": 0, "conversations": 1, "roas": 0 },
-            { "ad": "Dorian Gray - Video septiembre", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120252483379620380", "spend": 0.85, "impressions": 75, "linkClicks": 0, "purchases": 0, "purchaseValue": 0, "conversations": 1, "roas": 0 }
+            { "ad": "Outlet", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "link": "https://www.facebook.com/ads/manager/account/ads/?act=247978639820195&selected_ad_ids=120242310194600380", "spend": 4.07, "impressions": 153, "linkClicks": 4, "purchases": 0, "purchaseValue": 0, "conversations": 1, "roas": 0 }
           ]
         },
         "daily": [
-          { "day": "2026-12-01", "campaign": "Reconocimiento | LR", "spend": 5.74, "impressions": 4197, "linkClicks": 0, "allClicks": 62, "interactions": 0, "purchases": 0, "purchaseValue": 0, "conversations": 0, "results": 0 },
+          { "day": "2026-12-01", "campaign": "Reconocimiento | LR", "spend": 5.76, "impressions": 4206, "linkClicks": 0, "allClicks": 62, "interactions": 0, "purchases": 0, "purchaseValue": 0, "conversations": 0, "results": 0 },
           { "day": "2026-12-01", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "spend": 26.41, "impressions": 2058, "linkClicks": 46, "allClicks": 120, "interactions": 0, "purchases": 0, "purchaseValue": 0, "conversations": 20, "results": 0 },
-          { "day": "2026-12-01", "campaign": "Ventas E-Commerce | 2026 | LR | Inv. Total | Ver01", "spend": 32.01, "impressions": 2440, "linkClicks": 106, "allClicks": 152, "interactions": 0, "purchases": 0, "purchaseValue": 0, "conversations": 1, "results": 0 },
-          { "day": "2026-12-02", "campaign": "Reconocimiento | LR", "spend": 2.1, "impressions": 1673, "linkClicks": 0, "allClicks": 29, "interactions": 0, "purchases": 0, "purchaseValue": 0, "conversations": 0, "results": 0 },
-          { "day": "2026-12-02", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "spend": 15.64, "impressions": 1276, "linkClicks": 30, "allClicks": 76, "interactions": 0, "purchases": 0, "purchaseValue": 0, "conversations": 11, "results": 0 },
-          { "day": "2026-12-02", "campaign": "Ventas E-Commerce | 2026 | LR | Inv. Total | Ver01", "spend": 18.53, "impressions": 1362, "linkClicks": 52, "allClicks": 89, "interactions": 0, "purchases": 0, "purchaseValue": 0, "conversations": 2, "results": 0 }
+          { "day": "2026-12-01", "campaign": "Ventas E-Commerce | 2026 | LR | Inv. Total | Ver01", "spend": 32.01, "impressions": 2441, "linkClicks": 106, "allClicks": 152, "interactions": 0, "purchases": 0, "purchaseValue": 0, "conversations": 1, "results": 0 },
+          { "day": "2026-12-02", "campaign": "Reconocimiento | LR", "spend": 3.08, "impressions": 2522, "linkClicks": 0, "allClicks": 42, "interactions": 0, "purchases": 0, "purchaseValue": 0, "conversations": 0, "results": 0 },
+          { "day": "2026-12-02", "campaign": "Tráfico a Mensajes | WhatsApp | Inv Total | LR", "spend": 24.49, "impressions": 1919, "linkClicks": 51, "allClicks": 126, "interactions": 0, "purchases": 0, "purchaseValue": 0, "conversations": 24, "results": 0 },
+          { "day": "2026-12-02", "campaign": "Ventas E-Commerce | 2026 | LR | Inv. Total | Ver01", "spend": 24.78, "impressions": 1997, "linkClicks": 77, "allClicks": 124, "interactions": 0, "purchases": 0, "purchaseValue": 0, "conversations": 4, "results": 0 }
         ],
         "table": {
           "columns": [
@@ -10172,7 +10172,7 @@
           "types": [],
           "rows": [
             [1,0,0,0,null,0.01,5,null,0,0,0,0,0],
-            [1,0,0,1,null,5.7,4086,null,0,0,0,0,0],
+            [1,0,0,1,null,5.72,4095,null,0,0,0,0,0],
             [1,0,0,2,null,0.03,106,null,0,0,0,0,0],
             [1,1,1,3,null,1.03,155,null,2,0,0,1,0],
             [1,1,2,4,null,10.99,493,null,8,0,0,5,0],
@@ -10184,22 +10184,22 @@
             [1,1,3,10,null,0.84,73,null,0,0,0,1,0],
             [1,1,3,11,null,2.57,257,null,8,0,0,2,0],
             [1,2,4,12,null,9.03,909,null,9,0,0,1,0],
-            [1,2,4,13,null,22.98,1531,null,97,0,0,0,0],
+            [1,2,4,13,null,22.98,1532,null,97,0,0,0,0],
             [2,0,0,0,null,0,2,null,0,0,0,0,0],
-            [2,0,0,1,null,2.09,1647,null,0,0,0,0,0],
-            [2,0,0,2,null,0.01,24,null,0,0,0,0,0],
-            [2,1,1,14,null,0.22,20,null,0,0,0,0,0],
-            [2,1,1,3,null,1.38,187,null,5,0,0,2,0],
-            [2,1,2,4,null,1.44,86,null,4,0,0,2,0],
-            [2,1,2,15,null,2.53,95,null,1,0,0,0,0],
-            [2,1,2,5,null,2.8,227,null,6,0,0,4,0],
-            [2,1,1,6,null,0.26,29,null,0,0,0,0,0],
+            [2,0,0,1,null,3.07,2479,null,0,0,0,0,0],
+            [2,0,0,2,null,0.01,41,null,0,0,0,0,0],
+            [2,1,1,14,null,0.23,21,null,0,0,0,0,0],
+            [2,1,1,3,null,2.14,265,null,7,0,0,2,0],
+            [2,1,2,4,null,1.47,89,null,4,0,0,2,0],
+            [2,1,2,15,null,4.07,153,null,4,0,0,1,0],
+            [2,1,2,5,null,4.81,366,null,13,0,0,8,0],
+            [2,1,1,6,null,0.34,32,null,0,0,0,0,0],
             [2,1,1,7,null,0.27,16,null,1,0,0,0,0],
-            [2,1,1,8,null,1.88,161,null,1,0,0,1,0],
-            [2,1,3,9,null,3.1,257,null,11,0,0,2,0],
+            [2,1,1,8,null,3.17,238,null,2,0,0,2,0],
+            [2,1,3,9,null,3.19,268,null,11,0,0,2,0],
             [2,1,3,10,null,0.01,2,null,0,0,0,0,0],
-            [2,1,3,11,null,1.75,196,null,1,0,0,0,0],
-            [2,2,4,13,null,18.53,1362,null,52,0,0,2,0]
+            [2,1,3,11,null,4.79,469,null,9,0,0,7,0],
+            [2,2,4,13,null,24.78,1997,null,77,0,0,4,0]
           ]
         }
       },
@@ -10208,15 +10208,15 @@
           "google",
           "meta"
         ],
-        "spend": 104.56,
-        "impressions": 13119,
-        "clicks": 247,
+        "spend": 129.52,
+        "impressions": 15412,
+        "clicks": 314,
         "purchases": 0,
         "purchaseValue": 0,
-        "cpm": 7.97,
+        "cpm": 8.4,
         "costPerPurchase": null,
         "roas": 0,
-        "spendShare": { "google": 0.0395, "meta": 0.9605 },
+        "spendShare": { "google": 0.1003, "meta": 0.8997 },
         "dailyBasis": "real",
         "notes": [
           "Clics = clics de Google Ads + clics en el enlace de Meta.",
@@ -10306,25 +10306,25 @@
     },
     "2026-12": {
       "through": "2026-12-02",
-      "at": "2026-12-02T18:02:30.991Z",
+      "at": "2026-12-02T23:02:10.474Z",
       "campaigns": [
         {
           "campaign": "Search | LR",
-          "top_rate": 0.7471,
-          "absolute_top_rate": 0.3448,
-          "top_share": null,
-          "absolute_top_share": null,
-          "lost_top_budget": null,
-          "lost_top_rank": null,
+          "top_rate": 0.7181000000000001,
+          "absolute_top_rate": 0.3032,
+          "top_share": 0.19829999999999998,
+          "absolute_top_share": 0.1074,
+          "lost_top_budget": 0.5868,
+          "lost_top_rank": 0.21489999999999998,
           "groups": [
-            { "id": "155385398856", "name": "Términos Generales", "top_rate": 0.7162162162162162, "absolute_top_rate": 0.25675675675675674, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
+            { "id": "155385398856", "name": "Términos Generales", "top_rate": 0.6951219512195121, "absolute_top_rate": 0.23780487804878048, "top_share": 0.15178571428571427, "absolute_top_share": 0.0999, "lost_top_budget": 0.6160714285714286, "lost_top_rank": 0.23214285714285715 },
             { "id": "155729664875", "name": "Ropa Para Bebés", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
             { "id": "158682062127", "name": "Ropa para Bautizos", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
             { "id": "198807601888", "name": "Martin Aranda 2x1", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
-            { "id": "200032327635", "name": "Términos Marca", "top_rate": 1, "absolute_top_rate": 1, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
+            { "id": "200032327635", "name": "Términos Marca", "top_rate": 1, "absolute_top_rate": 1, "top_share": 1, "absolute_top_share": 1, "lost_top_budget": 0, "lost_top_rank": 0 },
             { "id": "203627833122", "name": "Regalo Recién Nacido", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
             { "id": "205149017907", "name": "Outlet", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
-            { "id": "205688502401", "name": "Bautizo", "top_rate": 0.6666666666666666, "absolute_top_rate": 0.3333333333333333, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
+            { "id": "205688502401", "name": "Bautizo", "top_rate": 0.7, "absolute_top_rate": 0.4, "top_share": 0.3333333333333333, "absolute_top_share": 0.3333333333333333, "lost_top_budget": 0.6666666666666666, "lost_top_rank": 0 },
             { "id": "207232440652", "name": "Navidad", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null }
           ]
         }

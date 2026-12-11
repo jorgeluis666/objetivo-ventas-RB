@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T11:24:41.587Z",
+  "generatedAt": "2026-12-11T18:32:32.022Z",
   "currency": "PEN",
   "rules": [
     "Meta Ads llega por día y la serie diaria es real. Google Ads depende del informe: el de Nexus trae la columna Día y va con serie diaria real (granularity «diaria», google.daily: una fila por día y campaña); el exportado a mano no la trae y el mes es un total (granularity «mensual»), que el tablero reparte entre los días que cubre para poder sumarlo por ciclo de venta.",
@@ -19,8 +19,8 @@
       "folderUrl": "https://drive.google.com/drive/folders/1TT5KTVZuGlFc7OqvGAz9nuRVyJFvwJpd",
       "discovery": "apps script",
       "files": [
-        { "id": "10Zn7WLObyHDWSfeJlT9GRyVj7v6TkZAiJGiwECW3YFY", "name": "Royal Baby GA - Diciembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T11:02:21.903Z" },
-        { "id": "1l7RSkz0peNUQSQrToHZDkb5AkJaYIc0c5bueefDugys", "name": "Royal Baby GA - Noviembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T11:01:38.433Z" },
+        { "id": "10Zn7WLObyHDWSfeJlT9GRyVj7v6TkZAiJGiwECW3YFY", "name": "Royal Baby GA - Diciembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T18:02:22.223Z" },
+        { "id": "1l7RSkz0peNUQSQrToHZDkb5AkJaYIc0c5bueefDugys", "name": "Royal Baby GA - Noviembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T18:01:38.718Z" },
         { "id": "1trufAhvEwhHGVC1T8a9v0_rPDFa9EttIFi-mD6MjGVI", "name": "Royal Baby GA - Octubre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-11-30T23:01:29.409Z" },
         { "id": "14hfRraHyl3WHlqoEwVvnGjQAK_IRGITW_lpiUqplkzw", "name": "Royal Baby GA - Septiembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-10-31T23:00:31.029Z" },
         { "id": "1VH381U5vefmLiloy07NVzBx29BuzSxbA_vc_m0afrYY", "name": "Royal Baby - Octubre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-10-26T22:06:33.349Z" },
@@ -39,8 +39,8 @@
       "folderUrl": "https://drive.google.com/drive/folders/1kjz_QSgFpkd9semvyjrlLQi3ETH8-DPm",
       "discovery": "apps script",
       "files": [
-        { "id": "1i9iHL8uTIrVVoSnC_mrvHnKJjdu4xSY6Obcr14a3W-U", "name": "Royal Baby - Diciembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T11:00:59.983Z" },
-        { "id": "1nn3phwslw1GTlpjBHFa-zI_dQEUCbsEnZ2NwQWtMOQk", "name": "Royal Baby - Noviembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T11:00:54.040Z" },
+        { "id": "1i9iHL8uTIrVVoSnC_mrvHnKJjdu4xSY6Obcr14a3W-U", "name": "Royal Baby - Diciembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T18:01:06.701Z" },
+        { "id": "1nn3phwslw1GTlpjBHFa-zI_dQEUCbsEnZ2NwQWtMOQk", "name": "Royal Baby - Noviembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T18:00:59.897Z" },
         { "id": "1KlbLoCR--a_oMVPBv2meKtBLzvqOSvYUFS5mjbCHrys", "name": "Royal Baby - Octubre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-11-30T23:01:00.004Z" },
         { "id": "1_iTA-Gaj1YTI8JjL2_JgwlyzYLf5obuMR4Pm9BZMlSI", "name": "Royal Baby - Septiembre 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-11-01T01:37:10.271Z" },
         { "id": "1hRh2Xh8l1Cd2GMDX7m46S21w_0nnYKXWH0JbHOCbsec", "name": "Royal Baby - Agosto 2026", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-10-02T04:00:41.081Z" },
@@ -55,7 +55,8 @@
     }
   },
   "pending": [
-    "Google Ads: Enero 2026, Febrero 2026, Marzo 2026, Abril 2026, Mayo 2026, Junio 2026, Julio 2026, Agosto 2026 van con el informe por día porque no hay informe de campaña. Ese informe solo trae las campañas con términos de búsqueda, así que a las campañas de Performance Max o Display les falta todo su gasto: subir el informe de campaña de esos meses a la carpeta es lo que deja la cifra completa."
+    "Google Ads: Enero 2026, Febrero 2026, Marzo 2026, Abril 2026, Mayo 2026, Junio 2026, Julio 2026, Agosto 2026 van con el informe por día porque no hay informe de campaña. Ese informe solo trae las campañas con términos de búsqueda, así que a las campañas de Performance Max o Display les falta todo su gasto: subir el informe de campaña de esos meses a la carpeta es lo que deja la cifra completa.",
+    "Meta Ads: «Royal Baby - Diciembre 2026» no se pudo leer (no se pudo descargar: HTTP 401); Diciembre 2026 queda con los datos de la sincronización anterior."
   ],
   "warnings": [
     "Google Ads Enero 2026: no hay informe de campaña. Los totales salen del informe por día, donde solo aparecen las campañas con términos de búsqueda: una de Performance Max o de Display no sale, así que puede faltar una campaña entera, no solo un poco de gasto.",
@@ -9212,7 +9213,7 @@
       "id": "2026-11",
       "label": "Noviembre 2026",
       "google": {
-        "source": { "name": "Royal Baby GA - Noviembre 2026", "id": "1l7RSkz0peNUQSQrToHZDkb5AkJaYIc0c5bueefDugys", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T11:01:38.433Z" },
+        "source": { "name": "Royal Baby GA - Noviembre 2026", "id": "1l7RSkz0peNUQSQrToHZDkb5AkJaYIc0c5bueefDugys", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T18:01:38.718Z" },
         "monthFrom": "contenido",
         "granularity": "diaria",
         "coverage": { "start": "2026-11-01", "end": "2026-11-30", "days": 30, "daysInMonth": 30, "complete": true },
@@ -9277,9 +9278,9 @@
         "detail": null
       },
       "meta": {
-        "capturedAt": "2026-12-11T06:00:01-05:00",
+        "capturedAt": "2026-12-11T13:00:01-05:00",
         "captureProvider": "Nexus",
-        "source": { "name": "Royal Baby - Noviembre 2026", "id": "1nn3phwslw1GTlpjBHFa-zI_dQEUCbsEnZ2NwQWtMOQk", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T11:00:54.040Z" },
+        "source": { "name": "Royal Baby - Noviembre 2026", "id": "1nn3phwslw1GTlpjBHFa-zI_dQEUCbsEnZ2NwQWtMOQk", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T18:00:59.897Z" },
         "monthFrom": "contenido",
         "granularity": "diaria",
         "coverage": { "start": "2026-11-01", "end": "2026-11-30", "days": 30, "daysInMonth": 30, "complete": true },
@@ -10061,20 +10062,20 @@
       "id": "2026-12",
       "label": "Diciembre 2026",
       "google": {
-        "source": { "name": "Royal Baby GA - Diciembre 2026", "id": "10Zn7WLObyHDWSfeJlT9GRyVj7v6TkZAiJGiwECW3YFY", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T11:02:21.903Z" },
+        "source": { "name": "Royal Baby GA - Diciembre 2026", "id": "10Zn7WLObyHDWSfeJlT9GRyVj7v6TkZAiJGiwECW3YFY", "mimeType": "application/vnd.google-apps.spreadsheet", "modifiedTime": "2026-12-11T18:02:22.223Z" },
         "monthFrom": "contenido",
         "granularity": "diaria",
-        "coverage": { "start": "2026-12-01", "end": "2026-12-11", "days": 9, "daysInMonth": 31, "complete": false },
+        "coverage": { "start": "2026-12-01", "end": "2026-12-11", "days": 10, "daysInMonth": 31, "complete": false },
         "segmentation": null,
         "campaignsComplete": true,
         "totalsSource": "suma de los totales por tipo de campaña",
-        "totals": { "cost": 182.45, "impressions": 3258, "clicks": 384, "conversions": 17, "purchases": null, "allConversions": null, "conversionValue": null, "ctr": 0.117864, "cpc": 0.48, "costPerConversion": 10.73, "costPerPurchase": null, "roas": null },
+        "totals": { "cost": 188.61, "impressions": 3362, "clicks": 402, "conversions": 17, "purchases": null, "allConversions": null, "conversionValue": null, "ctr": 0.119572, "cpc": 0.47, "costPerConversion": 11.09, "costPerPurchase": null, "roas": null },
         "conversionsByCategory": null,
         "byType": [
-          { "type": "Búsqueda", "cost": 182.45, "impressions": 3258, "clicks": 384, "conversions": 17, "purchases": 0, "allConversions": 0, "conversionValue": 0, "ctr": 0.117864, "cpc": 0.48, "costPerConversion": 10.73, "costPerPurchase": null, "roas": 0, "fromCampaigns": true }
+          { "type": "Búsqueda", "cost": 188.61, "impressions": 3362, "clicks": 402, "conversions": 17, "purchases": 0, "allConversions": 0, "conversionValue": 0, "ctr": 0.119572, "cpc": 0.47, "costPerConversion": 11.09, "costPerPurchase": null, "roas": 0, "fromCampaigns": true }
         ],
         "campaigns": [
-          { "campaign": "Search | LR", "status": "Habilitada", "type": "Búsqueda", "dailyBudget": null, "complete": true, "cost": 182.45, "impressions": 3258, "clicks": 384, "conversions": 17, "purchases": null, "allConversions": null, "conversionValue": null, "ctr": 0.117864, "cpc": 0.48, "costPerConversion": 10.73, "costPerPurchase": null, "roas": null, "conversionsByCategory": null }
+          { "campaign": "Search | LR", "status": "Habilitada", "type": "Búsqueda", "dailyBudget": null, "complete": true, "cost": 188.61, "impressions": 3362, "clicks": 402, "conversions": 17, "purchases": null, "allConversions": null, "conversionValue": null, "ctr": 0.119572, "cpc": 0.47, "costPerConversion": 11.09, "costPerPurchase": null, "roas": null, "conversionsByCategory": null }
         ],
         "daily": [
           { "day": "2026-12-02", "campaign": "Search | LR", "cost": 16.92, "impressions": 379, "clicks": 50, "conversions": 5, "purchases": null, "allConversions": null, "conversionValue": null },
@@ -10085,7 +10086,8 @@
           { "day": "2026-12-07", "campaign": "Search | LR", "cost": 27.63, "impressions": 458, "clicks": 53, "conversions": 1, "purchases": null, "allConversions": null, "conversionValue": null },
           { "day": "2026-12-08", "campaign": "Search | LR", "cost": 19.02, "impressions": 306, "clicks": 31, "conversions": 0, "purchases": null, "allConversions": null, "conversionValue": null },
           { "day": "2026-12-09", "campaign": "Search | LR", "cost": 20.14, "impressions": 361, "clicks": 44, "conversions": 4, "purchases": null, "allConversions": null, "conversionValue": null },
-          { "day": "2026-12-10", "campaign": "Search | LR", "cost": 23.71, "impressions": 411, "clicks": 51, "conversions": 4, "purchases": null, "allConversions": null, "conversionValue": null }
+          { "day": "2026-12-10", "campaign": "Search | LR", "cost": 23.71, "impressions": 411, "clicks": 51, "conversions": 4, "purchases": null, "allConversions": null, "conversionValue": null },
+          { "day": "2026-12-11", "campaign": "Search | LR", "cost": 6.16, "impressions": 104, "clicks": 18, "conversions": 0, "purchases": null, "allConversions": null, "conversionValue": null }
         ],
         "checks": [],
         "repairs": [],
@@ -10399,15 +10401,15 @@
           "google",
           "meta"
         ],
-        "spend": 860.69,
-        "impressions": 121685,
-        "clicks": 1490,
+        "spend": 866.85,
+        "impressions": 121789,
+        "clicks": 1508,
         "purchases": 4,
         "purchaseValue": 359.1,
-        "cpm": 7.07,
-        "costPerPurchase": 215.17,
-        "roas": 0.42,
-        "spendShare": { "google": 0.212, "meta": 0.788 },
+        "cpm": 7.12,
+        "costPerPurchase": 216.71,
+        "roas": 0.41,
+        "spendShare": { "google": 0.2176, "meta": 0.7824 },
         "dailyBasis": "real",
         "notes": [
           "Clics = clics de Google Ads + clics en el enlace de Meta.",
@@ -10425,7 +10427,7 @@
   "visibilityByMonth": {
     "2026-11": {
       "through": "2026-11-30",
-      "at": "2026-12-11T11:01:38.433Z",
+      "at": "2026-12-11T18:01:38.718Z",
       "campaigns": [
         {
           "campaign": "Search | LR",
@@ -10497,25 +10499,25 @@
     },
     "2026-12": {
       "through": "2026-12-11",
-      "at": "2026-12-11T11:02:21.903Z",
+      "at": "2026-12-11T18:02:22.223Z",
       "campaigns": [
         {
           "campaign": "Search | LR",
-          "top_rate": 0.6881999999999999,
-          "absolute_top_rate": 0.29510000000000003,
-          "top_share": 0.1155,
+          "top_rate": 0.6877,
+          "absolute_top_rate": 0.2953,
+          "top_share": 0.1157,
           "absolute_top_share": 0.0999,
-          "lost_top_budget": 0.2498,
-          "lost_top_rank": 0.6347,
+          "lost_top_budget": 0.2488,
+          "lost_top_rank": 0.6355,
           "groups": [
-            { "id": "155385398856", "name": "Términos Generales", "top_rate": 0.6778770362585391, "absolute_top_rate": 0.2590646347871781, "top_share": 0.11110155645369335, "absolute_top_share": 0.0999, "lost_top_budget": 0.24817267176885371, "lost_top_rank": 0.6407257717774529 },
+            { "id": "155385398856", "name": "Términos Generales", "top_rate": 0.676829268292683, "absolute_top_rate": 0.2571138211382114, "top_share": 0.11118678699131619, "absolute_top_share": 0.0999, "lost_top_budget": 0.24731823599523242, "lost_top_rank": 0.6414949770134514 },
             { "id": "155729664875", "name": "Ropa Para Bebés", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
             { "id": "158682062127", "name": "Ropa para Bautizos", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
             { "id": "198807601888", "name": "Martin Aranda 2x1", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
-            { "id": "200032327635", "name": "Términos Marca", "top_rate": 0.7593984962406015, "absolute_top_rate": 0.4849624060150376, "top_share": 0.12362971985383678, "absolute_top_share": 0.0999, "lost_top_budget": 0.269183922046285, "lost_top_rank": 0.6071863580998782 },
+            { "id": "200032327635", "name": "Términos Marca", "top_rate": 0.7634408602150538, "absolute_top_rate": 0.4946236559139785, "top_share": 0.12409638554216867, "absolute_top_share": 0.0999, "lost_top_budget": 0.2674698795180723, "lost_top_rank": 0.608433734939759 },
             { "id": "203627833122", "name": "Regalo Recién Nacido", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
             { "id": "205149017907", "name": "Outlet", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null },
-            { "id": "205688502401", "name": "Bautizo", "top_rate": 0.6952380952380952, "absolute_top_rate": 0.4666666666666667, "top_share": 0.238562091503268, "absolute_top_share": 0.16013071895424835, "lost_top_budget": 0.20588235294117646, "lost_top_rank": 0.5555555555555556 },
+            { "id": "205688502401", "name": "Bautizo", "top_rate": 0.6902654867256637, "absolute_top_rate": 0.4690265486725664, "top_share": 0.24193548387096775, "absolute_top_share": 0.16451612903225807, "lost_top_budget": 0.2032258064516129, "lost_top_rank": 0.5548387096774193 },
             { "id": "207232440652", "name": "Navidad", "top_rate": null, "absolute_top_rate": null, "top_share": null, "absolute_top_share": null, "lost_top_budget": null, "lost_top_rank": null }
           ]
         }

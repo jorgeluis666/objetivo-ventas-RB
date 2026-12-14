@@ -1,8 +1,8 @@
 name: PDF original para Nexus
 on:
   schedule:
-    - cron: '45 4 * * 1'
-    - cron: '45 4 1 * *'
+    - cron: '20 5 * * 1'   # 00:20 de Lima: respaldo; el disparo puntual lo hace Nexus
+    - cron: '20 5 1 * *'
     - cron: '35 11 * * 1'
     - cron: '35 11 1 * *'
   workflow_dispatch:

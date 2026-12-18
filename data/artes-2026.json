@@ -4,10 +4,8 @@
     "name": "06 Artes",
     "url": "https://drive.google.com/drive/folders/1ab1a50IRolSq5qydzycRsGctbG8J9gmP"
   },
-  "sincronizado": "2026-12-17T23:31:59.028Z",
-  "avisos": [
-    "El carrusel «Holiday Sale - Imagen (Carrusel)» no tiene imágenes dentro."
-  ],
+  "sincronizado": "2026-12-18T11:24:58.990Z",
+  "avisos": [],
   "months": {
     "2026-10": {
       "folder": {
@@ -587,6 +585,25 @@
         "campana": "Nexus - Meta",
         "driveId": "1gsnXU6eY_GdMCXKxe-edG1wjN8MxOADp",
         "kind": "video"
+      },
+      {
+        "file": "Holiday Sale - Imagen (Carrusel)",
+        "campana": "Nexus - Meta",
+        "driveId": "1IC37KOHxoVvbRaYj_b95g_9ELcosNIuy",
+        "kind": "carrusel",
+        "slides": [
+          "1IC37KOHxoVvbRaYj_b95g_9ELcosNIuy",
+          "1krXLVZ8DrJiNN0NGp_SVX0BlyziNuNoJ",
+          "1w3nitB6LOoR2ENvZt_RHuWam9hvoRXLA",
+          "1sTnkh3GbY_N6zNuY_uHencT0V0WPHvjW",
+          "16IuxgL0AEPiuEi_r_1t7FFRAhwJk3w9i",
+          "1KBuQhiorp3m1O4-Yt-9NhUrOl_CSFk_J",
+          "1EUVElK6ibCAr5jFd8eBTHNKn7qa9Z80w",
+          "1ER9bJNXtmST7BU8ZpfH3VoMOruG-8iVM",
+          "1GGVIj_1pFegvY6Vp-4xIhkYP6A3t-BA5",
+          "1s25Yn7t7Z5cgFqN1duN_9FBtP5_MSc7m"
+        ],
+        "ordenIncierto": true
       },
       {
         "file": "Holiday sale - Video.mp4",
